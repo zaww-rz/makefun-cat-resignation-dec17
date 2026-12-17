@@ -1,4 +1,4 @@
-"""Write the one-line cat resignation entry."""
+"""Write the one-line cat resignation entry (final)."""
 
 from pathlib import Path
 
